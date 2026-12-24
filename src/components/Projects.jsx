@@ -3,7 +3,7 @@ import Shot from './Shot.jsx'
 
 export default function Projects({ t, lang, onOpen }) {
   return (
-    <section id="work" className="flex flex-col gap-8 bg-white px-4 py-16 text-night sm:px-[5vw] sm:py-24">
+    <section id="work" className="flex flex-col gap-8 bg-gray-100 px-4 py-16 text-night sm:px-[5vw] sm:py-24">
       <h2 className="text-[clamp(2rem,5vw,3.5rem)] leading-none">{t.work}</h2>
       <div className="flex flex-wrap gap-x-6 gap-y-12">
         {projects.map((p, i) => (
