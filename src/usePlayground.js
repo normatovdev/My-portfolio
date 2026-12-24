@@ -41,6 +41,8 @@ export default function usePlayground(ref, pieces, { onOpen, onLoose }) {
 
       const W = pit.clientWidth
       const H = pit.clientHeight
+      const intro = pit.previousElementSibling
+      const introEnd = intro.offsetTop + intro.offsetHeight
       const engine = Engine.create()
       const { world } = engine
       const wall = { isStatic: true }
@@ -62,7 +64,8 @@ export default function usePlayground(ref, pieces, { onOpen, onLoose }) {
           const row = Math.floor(i / perRow)
           const inRow = Math.min(perRow, countLetters(pieces) - row * perRow)
           const gap = w * 1.08
-          item.home = { x: W / 2 + ((i % perRow) - (inRow - 1) / 2) * gap, y: H * (rows > 1 ? 0.47 : 0.53) + (row - (rows - 1) / 2) * gap }
+          const middle = Math.max(H * (rows > 1 ? 0.47 : 0.53), introEnd + 20 + (rows * gap) / 2)
+          item.home = { x: W / 2 + ((i % perRow) - (inRow - 1) / 2) * gap, y: middle + (row - (rows - 1) / 2) * gap }
           item.body = p.round
             ? Bodies.circle(item.home.x, item.home.y, w / 2, { restitution: 0.45, friction: 0.3 })
             : Bodies.rectangle(item.home.x, item.home.y, w, h, opts)
