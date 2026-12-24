@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Onest Variable', system-ui, sans-serif;
+  --font-display: 'Unbounded Variable', 'Onest Variable', sans-serif;
+  --color-sun: #ffc91f;
+  --color-night: #1d1740;
+  --color-tomato: #cf3520;
+  --color-sky: #2459f0;
+  --color-rose: #ff9fc4;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-sun text-night font-sans; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display font-semibold text-balance; }
+  h1, h2 { @apply tracking-tight; }
+  h1 { @apply font-extrabold; }
+  button, a { @apply cursor-pointer; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+}
