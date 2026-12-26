@@ -42,7 +42,7 @@ export const projects = [
       detail: 'The database checks the order total and the stock, so a price changed in the browser has no effect' },
   },
   {
-    id: 'journal', image: journal, phone: true, bg: 'bg-rose', link: 'https://training-journal-ruddy.vercel.app', code: 'https://github.com/normatovdev/Training-Journal',
+    id: 'journal', image: journal, phone: true, bg: 'bg-navy', link: 'https://training-journal-ruddy.vercel.app', code: 'https://github.com/normatovdev/Training-Journal',
     stack: ['React', 'Tailwind CSS', 'Supabase', 'PWA'],
     ru: { title: 'Журнал тренировок', short: 'Записи подходов и рост силы',
       task: 'Записывать подходы прямо в зале, даже когда нет интернета',

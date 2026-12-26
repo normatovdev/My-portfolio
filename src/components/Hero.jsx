@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from 'react'
 import { NAME, projects, skills } from '../content.js'
 import usePlayground from '../usePlayground.js'
 
-const COLORS = ['bg-tomato text-white', 'bg-night text-white', 'bg-white text-night', 'bg-sky text-white', 'bg-rose text-night']
+const COLORS = ['bg-tomato text-white', 'bg-night text-white', 'bg-white text-night', 'bg-sky text-white', 'bg-navy text-white']
 const PILLS = [COLORS[1], COLORS[3], COLORS[4], COLORS[0]]
 
 export default function Hero({ t, lang, onOpen }) {
